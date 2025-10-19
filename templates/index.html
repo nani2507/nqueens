@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>N-Queens Game</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>N-Queens Visualizer</h1>
+
+    <div class="controls">
+      <label>
+        n:
+        <input type="number" id="nInput" min="1" max="14" value="8" />
+      </label>
+      <button id="solveBtn">Solve</button>
+
+      <div id="meta" class="meta"></div>
+    </div>
+
+    <div class="board-area">
+      <div id="boardContainer"></div>
+      <div class="nav">
+        <button id="prevBtn" disabled>◀ Prev</button>
+        <span id="solLabel">Solution: — / —</span>
+        <button id="nextBtn" disabled>Next ▶</button>
+        <button id="autoBtn">Auto Play ▶</button>
+      </div>
+    </div>
+
+    <footer>
+      <small>Made with Python & Flask · Click Solve to fetch solutions from server · Created by "Aditya Srinivas"</small>
+    </footer>
+    
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
